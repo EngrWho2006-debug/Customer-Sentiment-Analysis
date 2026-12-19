@@ -1,0 +1,32 @@
+
+text,sentiment
+"The product is amazing and works perfectly",positive
+"I absolutely love this product",positive
+"Excellent quality and fast delivery",positive
+"Very happy with my purchase",positive
+"Great customer support and service",positive
+"The product is fantastic",positive
+"Really satisfied with the quality",positive
+"Wonderful experience with this company",positive
+"Delivery was quick and packaging was great",positive
+"Highly recommended product",positive
+"The product is terrible and useless",negative
+"I am very disappointed with this purchase",negative
+"Poor quality and bad packaging",negative
+"The delivery was extremely late",negative
+"Customer service was very disappointing",negative
+"This product stopped working",negative
+"Not worth the money",negative
+"Very bad experience",negative
+"The product arrived damaged",negative
+"I would not recommend this product",negative
+"The product is okay",neutral
+"Delivery was normal",neutral
+"The quality is average",neutral
+"It works as expected",neutral
+"Nothing special about this product",neutral
+"The service was neither good nor bad",neutral
+"Average experience overall",neutral
+"The product is acceptable",neutral
+"Packaging was standard",neutral
+"It meets basic expectations",neutral
