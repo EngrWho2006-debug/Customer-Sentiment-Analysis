@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # AI-Based Customer Feedback Sentiment Analysis
 
@@ -89,3 +90,7 @@ TF-IDF + Logistic Regression
 ## Author
 
 Pragya Singh
+=======
+# Customer-Sentiment-Analysis
+AI-Based Customer Feedback Sentiment Analysis using Python, NLP, TF-IDF, Logistic Regression and Streamlit.
+>>>>>>> 6ab9655471b2941cf1de67444a096404bb829de0
